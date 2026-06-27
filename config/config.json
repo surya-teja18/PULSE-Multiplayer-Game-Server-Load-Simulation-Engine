@@ -1,0 +1,9 @@
+{
+  "server_port": 8080,
+  "clients": 100,
+  "requests_per_client": 10,
+  "delay_ms": 50,
+  "thread_count": 8,
+  "timeout_sec": 5,
+  "output_folder": "reports"
+}

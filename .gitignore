@@ -1,0 +1,27 @@
+# Build outputs
+build/
+bin/
+
+# IDE files
+.vscode/
+.vs/
+*.user
+*.suo
+*.db
+*.ipch
+
+# Compilation artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Telemetry logs and reports
+*.log
+reports/simulation_report_*
+reports/test_run*
+simulator.log
